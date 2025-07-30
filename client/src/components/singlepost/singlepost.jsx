@@ -49,7 +49,7 @@ export default function Singlepost() {
   return (
     <div className="single-post">
       <div className="single-wraper">
-        {post.photo && <img src={PF + post.photo} alt="" className="image" />}
+        {post.photo && <img src={PF + post.photo} className="image" />}
         {updatemode ? (
           <input
             type="text"

@@ -57,3 +57,52 @@ position: relative;
     object-fit: cover;
     border-radius: 10px;
 }
+
+@media screen and (max-width: 768px) {
+  .write {
+    padding-top: 10px;
+  }
+
+  .write-form-group {
+    margin-left: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 10px;
+  }
+
+  .write-input {
+    font-size: 20px;
+    width: 100%;
+    padding: 12px;
+  }
+
+  .write-text {
+    font-size: 16px;
+    height: auto;
+    width: 100%;
+    padding: 10px;
+  }
+
+  .write-submit {
+    position: static;
+    margin: 20px auto 0;
+    width: 100%;
+    max-width: 200px;
+    text-align: center;
+    display: block;
+    font-size: 16px;
+  }
+
+  .image {
+    margin-left: 0;
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  .write-icon {
+    margin-bottom: 10px;
+  }
+}

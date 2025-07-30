@@ -32,11 +32,11 @@ function Topbar() {
               WRITE
             </Link>
           </li>
-          <li className="toplist-item">
+          {/* <li className="toplist-item">
             <Link className="link" to="/contact">
               CONTACT
             </Link>
-          </li>
+          </li> */}
          
           <li className="toplist-item" onClick={handlelogout}>{user && "LOGOUT"}</li>
         </ul>
