@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import Header from "../../header/header";
+import Header from "../../header/Header";
 import Posts from "../../posts/posts";
 import Sidebar from "../../sidebar/sidebar";
 
@@ -17,7 +17,7 @@ export default function Home() {
 
   useEffect(()=>{
     const fetchePOst = async ()=>{
-      const res= await axios.get("http://localhost:3000/api/post" + search)
+      const res= await axios.get("/api/post" + search)
      
       setPosts(res.data);
     }

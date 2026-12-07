@@ -42,7 +42,7 @@ app.use("/api/auth",authRoute)
 app.use("/api/user",userRoute)
 app.use("/api/post",postRoute)
 app.use("/api/category",categoryRoute)
-app.listen(3000,()=>{
+app.listen(process.env.PORT || 3000,()=>{
     console.log("backend is runing")
 });
 

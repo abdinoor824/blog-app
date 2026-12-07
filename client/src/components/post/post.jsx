@@ -2,7 +2,7 @@ import "./post.css"
 import { Link } from "react-router-dom";
 
 export default function Post({post}) {
-  const PF ="http://localhost:3000/images/";
+  const PF =(import.meta.env.VITE_API_URL || "http://localhost:3000") + "/images/";
   
   return (
     <div className="post">

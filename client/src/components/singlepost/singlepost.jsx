@@ -9,7 +9,7 @@ import { context } from "../context/context";
 export default function Singlepost() {
   const { user } = useContext(context);
   const [post, setPosts] = useState({});
-  const PF = "http://localhost:3000/images/";
+  const PF = (import.meta.env.VITE_API_URL || "http://localhost:3000") + "/images/";
 
   const location = useLocation();
   const path = location.pathname.split("/")[2];
@@ -18,7 +18,7 @@ export default function Singlepost() {
   const [updatemode, setUpdateMode] = useState(false);
   useEffect(() => {
     const getPost = async () => {
-      const res = await axios.get("http://localhost:3000/api/post/" + path);
+      const res = await axios.get("/api/post/" + path);
 
       setPosts(res.data);
       setDesc(res.data.desc);
@@ -28,7 +28,7 @@ export default function Singlepost() {
   }, []);
   const handleDelete = async () => {
     try {
-      await axios.delete(`http://localhost:3000/api/post/${post._id}`, {
+      await axios.delete(`/api/post/${post._id}`, {
         data: { username: user.username },
       });
       window.location.replace("/");
@@ -36,7 +36,7 @@ export default function Singlepost() {
   };
   const handleUpdate = async () => {
     try {
-      await axios.put(`http://localhost:3000/api/post/${post._id}`, {
+      await axios.put(`/api/post/${post._id}`, {
         username: user.username,
         title,
         desc,

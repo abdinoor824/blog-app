@@ -23,12 +23,12 @@ const handlesubmit = async (e)=>{
     data.append("file",file);
     newPost.photo= filename;
     try{
-    await axios.post("http://localhost:3000/api/upload",data)
+    await axios.post("/api/upload",data)
 
     }catch(err){
   console.log(err)
     } try{
-      const res = await axios.post("http://localhost:3000/api/post",newPost);
+      const res = await axios.post("/api/post",newPost);
       window.location.replace(`/post/${res.data._id}`  );
     }catch(err){
        console.log(err)

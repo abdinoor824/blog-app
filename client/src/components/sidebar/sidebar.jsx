@@ -7,7 +7,7 @@ const [cats,setCats]=useState([])
 
 useEffect(()=>{
   const getCats = async ()=>{
-    const res = await axios.get("http://localhost:3000/api/category");
+    const res = await axios.get("/api/category");
     setCats(res.data)
 
   }
